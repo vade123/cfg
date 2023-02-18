@@ -1,0 +1,1 @@
+-novid -tickrate 128 -nojoy +fps_max 300 -high +exec autoexec.cfg
